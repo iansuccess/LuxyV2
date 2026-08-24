@@ -38,8 +38,8 @@ const helpCmd = require('./help.js');
 
 
 const TOKEN = process.env.TOKEN;
-const BOT_OWNER_ID = process.env.BOT_OWNER_ID;
-const BOT_ID = process.env.BOT_ID;
+const BOT_OWNER_ID = "1531611262159687820";
+const BOT_ID = "1535479327234461756";
 
 
 
