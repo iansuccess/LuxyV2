@@ -886,9 +886,4 @@ client.on('voiceStateUpdate', async (oldState, newState) => {
 });
 
 
-
-
-
-
-
-client.login(TOKEN);
+client.login(process.env.TOKEN);
